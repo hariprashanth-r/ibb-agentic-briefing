@@ -1,0 +1,452 @@
+{
+  "C-1001": {
+    "segment": "DDA",
+    "income": 404902,
+    "n_cards": 0,
+    "n_accounts": 1,
+    "credit_score": 829,
+    "fraud_score": 0.422,
+    "default_flag": 0
+  },
+  "C-1002": {
+    "segment": "DDA",
+    "income": 692986,
+    "n_cards": 1,
+    "n_accounts": 3,
+    "credit_score": 553,
+    "fraud_score": 0.16,
+    "default_flag": 0
+  },
+  "C-1003": {
+    "segment": "NON_DDA",
+    "income": 1727114,
+    "n_cards": 3,
+    "n_accounts": 1,
+    "credit_score": 743,
+    "fraud_score": 0.293,
+    "default_flag": 1
+  },
+  "C-1004": {
+    "segment": "NON_DDA",
+    "income": 2721590,
+    "n_cards": 2,
+    "n_accounts": 1,
+    "credit_score": 736,
+    "fraud_score": 0.355,
+    "default_flag": 0
+  },
+  "C-1005": {
+    "segment": "NON_DDA",
+    "income": 599483,
+    "n_cards": 1,
+    "n_accounts": 1,
+    "credit_score": 835,
+    "fraud_score": 0.324,
+    "default_flag": 0
+  },
+  "C-1006": {
+    "segment": "DDA",
+    "income": 1260697,
+    "n_cards": 2,
+    "n_accounts": 2,
+    "credit_score": 621,
+    "fraud_score": 0.561,
+    "default_flag": 0
+  },
+  "C-1007": {
+    "segment": "NON_DDA",
+    "income": 2751931,
+    "n_cards": 0,
+    "n_accounts": 3,
+    "credit_score": 628,
+    "fraud_score": 0.792,
+    "default_flag": 0
+  },
+  "C-1008": {
+    "segment": "NON_DDA",
+    "income": 2801520,
+    "n_cards": 0,
+    "n_accounts": 2,
+    "credit_score": 608,
+    "fraud_score": 0.537,
+    "default_flag": 0
+  },
+  "C-1009": {
+    "segment": "NON_DDA",
+    "income": 2988388,
+    "n_cards": 2,
+    "n_accounts": 2,
+    "credit_score": 809,
+    "fraud_score": 0.153,
+    "default_flag": 0
+  },
+  "C-1010": {
+    "segment": "DDA",
+    "income": 2562319,
+    "n_cards": 2,
+    "n_accounts": 3,
+    "credit_score": 798,
+    "fraud_score": 0.978,
+    "default_flag": 0
+  },
+  "C-1011": {
+    "segment": "DDA",
+    "income": 838512,
+    "n_cards": 1,
+    "n_accounts": 3,
+    "credit_score": 741,
+    "fraud_score": 0.518,
+    "default_flag": 0
+  },
+  "C-1012": {
+    "segment": "DDA",
+    "income": 1339791,
+    "n_cards": 0,
+    "n_accounts": 2,
+    "credit_score": 586,
+    "fraud_score": 0.059,
+    "default_flag": 0
+  },
+  "C-1013": {
+    "segment": "DDA",
+    "income": 431755,
+    "n_cards": 3,
+    "n_accounts": 1,
+    "credit_score": 599,
+    "fraud_score": 0.354,
+    "default_flag": 0
+  },
+  "C-1014": {
+    "segment": "NON_DDA",
+    "income": 2258843,
+    "n_cards": 0,
+    "n_accounts": 1,
+    "credit_score": 581,
+    "fraud_score": 0.339,
+    "default_flag": 0
+  },
+  "C-1015": {
+    "segment": "DDA",
+    "income": 1342940,
+    "n_cards": 0,
+    "n_accounts": 3,
+    "credit_score": 776,
+    "fraud_score": 0.856,
+    "default_flag": 0
+  },
+  "C-1016": {
+    "segment": "DDA",
+    "income": 512182,
+    "n_cards": 3,
+    "n_accounts": 3,
+    "credit_score": 834,
+    "fraud_score": 0.487,
+    "default_flag": 0
+  },
+  "C-1017": {
+    "segment": "DDA",
+    "income": 1544482,
+    "n_cards": 0,
+    "n_accounts": 1,
+    "credit_score": 710,
+    "fraud_score": 0.584,
+    "default_flag": 1
+  },
+  "C-1018": {
+    "segment": "DDA",
+    "income": 538570,
+    "n_cards": 0,
+    "n_accounts": 1,
+    "credit_score": 670,
+    "fraud_score": 0.942,
+    "default_flag": 0
+  },
+  "C-1019": {
+    "segment": "DDA",
+    "income": 2728162,
+    "n_cards": 1,
+    "n_accounts": 3,
+    "credit_score": 685,
+    "fraud_score": 0.672,
+    "default_flag": 0
+  },
+  "C-1020": {
+    "segment": "NON_DDA",
+    "income": 2217738,
+    "n_cards": 0,
+    "n_accounts": 1,
+    "credit_score": 587,
+    "fraud_score": 0.506,
+    "default_flag": 0
+  },
+  "C-1021": {
+    "segment": "DDA",
+    "income": 1763849,
+    "n_cards": 3,
+    "n_accounts": 1,
+    "credit_score": 603,
+    "fraud_score": 0.134,
+    "default_flag": 0
+  },
+  "C-1022": {
+    "segment": "DDA",
+    "income": 748941,
+    "n_cards": 1,
+    "n_accounts": 1,
+    "credit_score": 685,
+    "fraud_score": 0.251,
+    "default_flag": 0
+  },
+  "C-1023": {
+    "segment": "DDA",
+    "income": 687127,
+    "n_cards": 2,
+    "n_accounts": 2,
+    "credit_score": 607,
+    "fraud_score": 0.883,
+    "default_flag": 1
+  },
+  "C-1024": {
+    "segment": "DDA",
+    "income": 2588371,
+    "n_cards": 2,
+    "n_accounts": 2,
+    "credit_score": 602,
+    "fraud_score": 0.56,
+    "default_flag": 0
+  },
+  "C-1025": {
+    "segment": "NON_DDA",
+    "income": 2903243,
+    "n_cards": 1,
+    "n_accounts": 1,
+    "credit_score": 720,
+    "fraud_score": 0.412,
+    "default_flag": 0
+  },
+  "C-1026": {
+    "segment": "DDA",
+    "income": 1419064,
+    "n_cards": 3,
+    "n_accounts": 3,
+    "credit_score": 585,
+    "fraud_score": 0.279,
+    "default_flag": 0
+  },
+  "C-1027": {
+    "segment": "NON_DDA",
+    "income": 2549051,
+    "n_cards": 2,
+    "n_accounts": 1,
+    "credit_score": 772,
+    "fraud_score": 0.786,
+    "default_flag": 0
+  },
+  "C-1028": {
+    "segment": "NON_DDA",
+    "income": 2842624,
+    "n_cards": 1,
+    "n_accounts": 1,
+    "credit_score": 550,
+    "fraud_score": 0.807,
+    "default_flag": 0
+  },
+  "C-1029": {
+    "segment": "DDA",
+    "income": 1827655,
+    "n_cards": 2,
+    "n_accounts": 3,
+    "credit_score": 648,
+    "fraud_score": 0.94,
+    "default_flag": 0
+  },
+  "C-1030": {
+    "segment": "DDA",
+    "income": 2881656,
+    "n_cards": 3,
+    "n_accounts": 2,
+    "credit_score": 636,
+    "fraud_score": 0.284,
+    "default_flag": 0
+  },
+  "C-1031": {
+    "segment": "NON_DDA",
+    "income": 691694,
+    "n_cards": 1,
+    "n_accounts": 1,
+    "credit_score": 793,
+    "fraud_score": 0.768,
+    "default_flag": 0
+  },
+  "C-1032": {
+    "segment": "NON_DDA",
+    "income": 2038291,
+    "n_cards": 0,
+    "n_accounts": 3,
+    "credit_score": 604,
+    "fraud_score": 0.219,
+    "default_flag": 0
+  },
+  "C-1033": {
+    "segment": "NON_DDA",
+    "income": 510631,
+    "n_cards": 3,
+    "n_accounts": 1,
+    "credit_score": 808,
+    "fraud_score": 0.907,
+    "default_flag": 0
+  },
+  "C-1034": {
+    "segment": "NON_DDA",
+    "income": 967556,
+    "n_cards": 2,
+    "n_accounts": 2,
+    "credit_score": 696,
+    "fraud_score": 0.336,
+    "default_flag": 0
+  },
+  "C-1035": {
+    "segment": "DDA",
+    "income": 880382,
+    "n_cards": 3,
+    "n_accounts": 2,
+    "credit_score": 560,
+    "fraud_score": 0.766,
+    "default_flag": 0
+  },
+  "C-1036": {
+    "segment": "NON_DDA",
+    "income": 2300598,
+    "n_cards": 1,
+    "n_accounts": 2,
+    "credit_score": 798,
+    "fraud_score": 0.336,
+    "default_flag": 1
+  },
+  "C-1037": {
+    "segment": "NON_DDA",
+    "income": 992247,
+    "n_cards": 3,
+    "n_accounts": 1,
+    "credit_score": 744,
+    "fraud_score": 0.455,
+    "default_flag": 0
+  },
+  "C-1038": {
+    "segment": "NON_DDA",
+    "income": 1890170,
+    "n_cards": 0,
+    "n_accounts": 2,
+    "credit_score": 729,
+    "fraud_score": 0.069,
+    "default_flag": 0
+  },
+  "C-1039": {
+    "segment": "DDA",
+    "income": 430149,
+    "n_cards": 1,
+    "n_accounts": 1,
+    "credit_score": 838,
+    "fraud_score": 0.465,
+    "default_flag": 0
+  },
+  "C-1040": {
+    "segment": "NON_DDA",
+    "income": 1847258,
+    "n_cards": 2,
+    "n_accounts": 3,
+    "credit_score": 651,
+    "fraud_score": 0.691,
+    "default_flag": 1
+  },
+  "C-1041": {
+    "segment": "DDA",
+    "income": 727405,
+    "n_cards": 0,
+    "n_accounts": 2,
+    "credit_score": 727,
+    "fraud_score": 0.662,
+    "default_flag": 0
+  },
+  "C-1042": {
+    "segment": "DDA",
+    "income": 2422153,
+    "n_cards": 0,
+    "n_accounts": 1,
+    "credit_score": 771,
+    "fraud_score": 0.636,
+    "default_flag": 0
+  },
+  "C-1043": {
+    "segment": "NON_DDA",
+    "income": 941691,
+    "n_cards": 3,
+    "n_accounts": 3,
+    "credit_score": 674,
+    "fraud_score": 0.57,
+    "default_flag": 0
+  },
+  "C-1044": {
+    "segment": "NON_DDA",
+    "income": 1710949,
+    "n_cards": 2,
+    "n_accounts": 2,
+    "credit_score": 647,
+    "fraud_score": 0.72,
+    "default_flag": 0
+  },
+  "C-1045": {
+    "segment": "NON_DDA",
+    "income": 2628577,
+    "n_cards": 1,
+    "n_accounts": 3,
+    "credit_score": 847,
+    "fraud_score": 0.553,
+    "default_flag": 0
+  },
+  "C-1046": {
+    "segment": "NON_DDA",
+    "income": 2084692,
+    "n_cards": 1,
+    "n_accounts": 3,
+    "credit_score": 644,
+    "fraud_score": 0.739,
+    "default_flag": 0
+  },
+  "C-1047": {
+    "segment": "NON_DDA",
+    "income": 2772906,
+    "n_cards": 1,
+    "n_accounts": 3,
+    "credit_score": 614,
+    "fraud_score": 0.974,
+    "default_flag": 0
+  },
+  "C-1048": {
+    "segment": "NON_DDA",
+    "income": 829654,
+    "n_cards": 3,
+    "n_accounts": 2,
+    "credit_score": 755,
+    "fraud_score": 0.577,
+    "default_flag": 0
+  },
+  "C-1049": {
+    "segment": "DDA",
+    "income": 936389,
+    "n_cards": 1,
+    "n_accounts": 3,
+    "credit_score": 776,
+    "fraud_score": 0.589,
+    "default_flag": 0
+  },
+  "C-1050": {
+    "segment": "NON_DDA",
+    "income": 1580857,
+    "n_cards": 0,
+    "n_accounts": 1,
+    "credit_score": 656,
+    "fraud_score": 0.265,
+    "default_flag": 0
+  }
+}
